@@ -261,6 +261,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://static.xx.fbcdn.net/rsrc.php/y9/r/tL_v571NdZ0.svg" height="14"/> [Facebook Ads](https://github.com/gomarble-ai/facebook-ads-mcp-server) - MCP server acting as an interface to the Facebook Ads, enabling programmatic access to Facebook Ads data and management features.
 - <img src="https://img.icons8.com/?size=48&id=ui4CTPMMDCFh&format=png" height="14"/> [Google Ads](https://github.com/gomarble-ai/google-ads-mcp-server) - MCP server acting as an interface to the Google Ads, enabling programmatic access to Google Ads data and management features.
 <br />
+- [GEO Citation X-Ray](https://github.com/XingMXTeam/geo-citation-xray-mcp) - Free hosted Streamable HTTP MCP server (`https://maoxunxing.com/ai/api/mcp/`) for Shopify & SaaS AI citation diagnostics: real 4-bot WAF 403 probes, live Perplexity cited-source X-Ray, and drop-in Schema/Liquid fixes.
 
 ## 📝 <a name="note-taking"></a>Note Taking
 
